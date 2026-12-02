@@ -41,6 +41,3 @@ def to_csv(counts: dict) -> str:
         ss += f'{key},{value}\n'
 
     return ss
-        
-    
-    
